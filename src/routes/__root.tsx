@@ -81,10 +81,10 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { rel: "stylesheet", href: "https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap" },
     ],
     scripts: [
-      { src: "https://www.googletagmanager.com/gtag/js?id=G-FHBBMVCZYZ", async: true },
+      { src: "https://www.googletagmanager.com/gtm.js?id=GTM-MXJ86F2T", async: true },
       {
         children:
-          "window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date()); gtag('config', 'G-FHBBMVCZYZ');",
+          "window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date());",
       },
     ],
   }),
