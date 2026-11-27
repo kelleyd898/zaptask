@@ -26,4 +26,8 @@ describe("Site business rules", () => {
     expect(site.focus.ownerLine).toContain("single-member");
     expect(site.focus.ownerLine).toContain("owner");
   });
+
+  it("names Illinois, United States as the governing-law state", () => {
+    expect(site.legal.governingState).toBe("Illinois, United States");
+  });
 });

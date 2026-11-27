@@ -21,7 +21,7 @@ export const site = {
   },
   /** Legal placeholders — fill in once confirmed. */
   legal: {
-    governingState: "[State of registration — to be confirmed]",
+    governingState: "Illinois, United States",
     effectiveDate: "November 2026",
   },
   /** Portfolio is hidden until real, approved projects exist. */
