@@ -1,6 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useState, useRef, type FormEvent } from "react";
-import { Mail, Phone, Loader2, CalendarDays, MapPin } from "lucide-react";
+import { Mail, Loader2, CalendarDays, MapPin } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { pageHead } from "@/lib/seo";
 import { site } from "@/config/site";
@@ -13,7 +13,7 @@ export const Route = createFileRoute("/contact")({
     pageHead({
       path: "/contact",
       title: "Contact Zaptask LLC — Software Development Inquiries",
-      description: "Get in touch with Zaptask LLC by email, phone or our contact form for website, landing page, frontend and web application inquiries.",
+      description: "Get in touch with Zaptask LLC by email or our contact form for website, landing page, frontend and web application inquiries.",
     }),
   component: Contact,
 });
@@ -67,10 +67,6 @@ function Contact() {
           <a href={`mailto:${site.email}`} className="flex items-start gap-4 rounded-2xl border border-border bg-card p-6 transition-shadow hover:shadow-soft">
             <Mail className="mt-0.5 size-5 text-brand" />
             <div><p className="text-sm text-muted-foreground">Email</p><p className="font-medium break-all">{site.email}</p></div>
-          </a>
-          <a href={site.phoneHref} className="flex items-start gap-4 rounded-2xl border border-border bg-card p-6 transition-shadow hover:shadow-soft">
-            <Phone className="mt-0.5 size-5 text-brand" />
-            <div><p className="text-sm text-muted-foreground">Phone</p><p className="font-medium">{site.phone}</p></div>
           </a>
           <div className="flex items-start gap-4 rounded-2xl border border-border bg-card p-6">
             <MapPin className="mt-0.5 size-5 text-brand" />

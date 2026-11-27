@@ -1,6 +1,6 @@
 import { Link } from "@tanstack/react-router";
 import { useState, type ReactNode } from "react";
-import { Menu, X, Mail, Phone, ArrowRight } from "lucide-react";
+import { Menu, X, Mail, ArrowRight } from "lucide-react";
 import { buttonVariants } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 import { nav, site } from "@/config/site";
@@ -82,9 +82,6 @@ export function SiteFooter() {
           <div className="mt-6 space-y-2">
             <a href={`mailto:${site.email}`} className={cn(a, "flex items-center gap-2")}>
               <Mail className="size-4" /> {site.email}
-            </a>
-            <a href={site.phoneHref} className={cn(a, "flex items-center gap-2")}>
-              <Phone className="size-4" /> {site.phone}
             </a>
             {site.address && <p className="text-sm text-ink-foreground/65">{site.address}</p>}
           </div>

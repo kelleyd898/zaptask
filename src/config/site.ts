@@ -4,8 +4,6 @@ export const site = {
   shortName: "Zaptask",
   url: "https://zaptaskllc.com",
   email: "contact@zaptaskllc.com",
-  phone: "+1 (630) 639-2809",
-  phoneHref: "tel:+16306392809",
   markets: "United States and Canada",
   /** Mailing address shown in the footer, contact page and legal pages. */
   address: "425-1 S 3rd Street, Saint Charles, IL 60174",

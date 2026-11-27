@@ -17,7 +17,7 @@ export const Route = createFileRoute("/privacy")({
         { h: "Your Rights", body: <p>Depending on where you live — including under applicable U.S. state laws and Canada's PIPEDA — you may have the right to access, correct or delete your personal information. Contact us to make a request.</p> },
         { h: "Security", body: <p>We use reasonable safeguards to protect information, but no method of transmission over the internet is completely secure.</p> },
         { h: "Changes", body: <p>We may update this policy from time to time. The effective date above reflects the latest version.</p> },
-        { h: "Contact", body: <p>Questions about this policy can be sent to <a className="text-brand underline" href={`mailto:${site.email}`}>{site.email}</a> or {site.phone}.{site.address ? ` Mailing address: ${site.address}.` : ""}</p> },
+        { h: "Contact", body: <p>Questions about this policy can be sent to <a className="text-brand underline" href={`mailto:${site.email}`}>{site.email}</a>.{site.address ? ` Mailing address: ${site.address}.` : ""}</p> },
       ]}
     />
   ),
