@@ -4,12 +4,12 @@ import { site } from "@/config/site";
 import { LegalPage } from "@/components/site/legal";
 
 export const Route = createFileRoute("/refund-policy")({
-  head: () => pageHead({ path: "/refund-policy", title: "Refund Policy — Zaptask LLC", description: "How deposits, cancellations and refunds work for Zaptask LLC web development projects." }),
+  head: () => pageHead({ path: "/refund-policy", title: "Refund Policy — Zaptask LLC", description: "How deposits, cancellations and refunds work for Zaptask LLC design and web projects." }),
   component: () => (
     <LegalPage
       title="Refund Policy"
       sections={[
-        { h: "Overview", body: <p>{site.name} provides custom web development services. Because each project is built specifically for the client, refunds depend on how much work has been completed. The exact terms of each project are set in its written agreement, which takes priority over this policy.</p> },
+        { h: "Overview", body: <p>{site.name} provides custom design and web services. Because each project is built specifically for the client, refunds depend on how much work has been completed. The exact terms of each project are set in its written agreement, which takes priority over this policy.</p> },
         { h: "Consultations", body: <p>Initial consultations are free. No payment is collected and no refund applies.</p> },
         { h: "Deposits", body: <p>Projects usually begin with a deposit. If you cancel before any work has started, the deposit is refunded in full. Once work has begun, the deposit covers planning and work already completed and is non-refundable.</p> },
         { h: "Cancellation During a Project", body: <p>You may cancel a project at any time in writing. You will be billed only for work completed up to the cancellation date, and any amount paid beyond that will be refunded.</p> },

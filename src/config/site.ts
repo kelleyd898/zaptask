@@ -12,7 +12,7 @@ export const site = {
     audience: "small businesses",
     audienceEyebrow: "Now serving small businesses",
     audienceLine:
-      "We are currently working with small businesses — local shops, service providers and growing teams that need dependable websites and web tools without a large agency overhead.",
+      "We are currently working with small businesses — local shops, service providers and growing teams that need a strong brand and website without a large agency overhead.",
     ownerEyebrow: "Owner-operated",
     ownerLine:
       "Zaptask LLC is a single-member business managed by its owner, so the person you speak with is the person doing the work.",
@@ -31,7 +31,9 @@ export const site = {
 
 export const nav = [
   { to: "/", label: "Home" },
-  { to: "/about", label: "About" },
   { to: "/services", label: "Services" },
+  { to: "/pricing", label: "Pricing" },
+  { to: "/about", label: "About" },
+  { to: "/faq", label: "FAQ" },
   { to: "/contact", label: "Contact" },
 ] as const;

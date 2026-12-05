@@ -9,8 +9,8 @@ export const Route = createFileRoute("/services")({
   head: () =>
     pageHead({
       path: "/services",
-      title: "Services — Websites, Landing Pages, Frontend & Web Apps | Zaptask LLC",
-      description: "Website development, landing pages, frontend development, website maintenance and business web applications for small businesses in the US and Canada.",
+      title: "Services — Brand Identity, Graphic Design, Web Design & Creative Tech | Zaptask LLC",
+      description: "Brand identity, graphic design, web design and creative technology for small businesses in the US and Canada.",
     }),
   component: Services,
 });
@@ -18,8 +18,8 @@ export const Route = createFileRoute("/services")({
 function Services() {
   return (
     <>
-      <PageHero eyebrow="Services" title="Websites and web tools, done properly.">
-        Zaptask builds and maintains websites, landing pages and business web applications for small businesses across the United States and Canada. Every project is handled personally by the owner.
+      <PageHero eyebrow="Services" title="Four disciplines. One studio.">
+        From the mark on the business card to the motion on the screen — designed by one person, so it all matches. For small businesses across the United States and Canada.
       </PageHero>
 
       <nav aria-label="Services" className="border-b border-border bg-card">
@@ -41,7 +41,9 @@ function Services() {
                 <span className="grid size-10 place-items-center rounded-lg bg-brand-soft text-brand"><s.icon className="size-5" /></span>
                 <h2 className="text-2xl font-semibold md:text-3xl">{s.title}</h2>
               </div>
-              <p className="mt-4 text-muted-foreground">{s.summary}</p>
+              <p className="mt-4 text-lg font-medium">{s.tagline}</p>
+              <p className="mt-2 text-muted-foreground">{s.summary}</p>
+              <p className="mt-3 font-mono text-xs uppercase tracking-wider text-muted-foreground">{s.engagement}</p>
               <Link to="/book" search={{ service: s.title }} className="mt-6 inline-flex items-center gap-1.5 text-sm font-medium text-brand hover:underline">
                 {s.cta} <ArrowRight className="size-4" />
               </Link>

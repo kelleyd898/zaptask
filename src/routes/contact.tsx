@@ -12,8 +12,8 @@ export const Route = createFileRoute("/contact")({
   head: () =>
     pageHead({
       path: "/contact",
-      title: "Contact Zaptask LLC — Software Development Inquiries",
-      description: "Get in touch with Zaptask LLC by email or our contact form for website, landing page, frontend and web application inquiries.",
+      title: "Contact Zaptask LLC — Start a Project",
+      description: "Get in touch with Zaptask LLC by email or our contact form for brand identity, graphic design, web design and creative technology inquiries.",
     }),
   component: Contact,
 });

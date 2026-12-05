@@ -67,8 +67,8 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Zaptask LLC — Software Development & IT Services" },
-      { name: "description", content: "Software development and technology services for businesses in the United States and Canada." },
+      { title: "Zaptask LLC — Brand, Graphic & Web Design Studio" },
+      { name: "description", content: "Brand identity, graphic design, web design and creative technology for small businesses in the United States and Canada." },
       { name: "author", content: "Zaptask LLC" },
       { name: "theme-color", content: "#f9f8f5" },
     ],

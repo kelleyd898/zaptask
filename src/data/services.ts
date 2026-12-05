@@ -1,16 +1,13 @@
-import {
-  Globe,
-  LayoutDashboard,
-  MousePointerClick,
-  Layers,
-  RefreshCw,
-  type LucideIcon,
-} from "lucide-react";
+import { Fingerprint, PenTool, MonitorSmartphone, Sparkles, type LucideIcon } from "lucide-react";
 
 export interface Service {
   slug: string;
   title: string;
   icon: LucideIcon;
+  /** Short, punchy line used on cards. */
+  tagline: string;
+  /** How the work is engaged. */
+  engagement: string;
   summary: string;
   covers: string[];
   benefits: string[];
@@ -19,48 +16,47 @@ export interface Service {
 
 export const services: Service[] = [
   {
-    slug: "website-development",
-    title: "Website Development",
-    icon: Globe,
-    summary: "Professional, fast and accessible websites that represent your business clearly.",
-    covers: ["Information architecture", "Responsive development", "Content structure and SEO foundations", "Launch support"],
-    benefits: ["A credible online presence", "Consistent experience on every device", "A site your team can grow with"],
+    slug: "brand-identity",
+    title: "Brand Identity",
+    icon: Fingerprint,
+    tagline: "A brand people recognise at a glance.",
+    engagement: "Project-based",
+    summary: "Logo, colour and type brought together into one identity your business can use everywhere.",
+    covers: ["Logo systems and marks", "Colour and typography", "Brand guidelines", "Rebrands and refreshes"],
+    benefits: ["Instant recognition", "A consistent look on every surface", "Clear rules anyone can follow"],
+    cta: "Start a brand project",
+  },
+  {
+    slug: "graphic-design",
+    title: "Graphic Design",
+    icon: PenTool,
+    tagline: "Design that makes the work look considered.",
+    engagement: "Project & retainer",
+    summary: "Print, packaging, editorial and campaign design that is ready to send to a printer or post online.",
+    covers: ["Print and packaging", "Editorial and report layouts", "Pitch decks", "Campaign and social templates"],
+    benefits: ["Material that looks professional", "Files a printer can run", "Templates your team can reuse"],
+    cta: "Request design work",
+  },
+  {
+    slug: "web-design",
+    title: "Web Design",
+    icon: MonitorSmartphone,
+    tagline: "Sites that look like the brand and work like a tool.",
+    engagement: "Project-based",
+    summary: "Brand-first websites and landing pages, designed and built to be fast, accessible and easy to run.",
+    covers: ["Marketing websites", "Campaign landing pages", "Mobile-first builds", "Contact form setup"],
+    benefits: ["A credible online presence", "Pages built to convert", "A site you can keep up to date"],
     cta: "Plan your website",
   },
   {
-    slug: "landing-page-development",
-    title: "Landing Page Development",
-    icon: MousePointerClick,
-    summary: "Focused, well-structured pages built for a single campaign, product or offer.",
-    covers: ["Page structure and copy layout", "Responsive build", "Form and analytics integration", "Performance optimization"],
-    benefits: ["A clear message for visitors", "Fast load times", "Easy measurement of results"],
-    cta: "Request a landing page",
-  },
-  {
-    slug: "frontend-development",
-    title: "Frontend Development",
-    icon: Layers,
-    summary: "Clean, component-based user interfaces built with modern frontend technologies.",
-    covers: ["Design-to-code implementation", "Component libraries", "Accessibility improvements", "Performance tuning"],
-    benefits: ["Consistent, polished interfaces", "Reusable UI components", "Better usability for all visitors"],
-    cta: "Discuss frontend work",
-  },
-  {
-    slug: "website-maintenance",
-    title: "Website Maintenance & Updates",
-    icon: RefreshCw,
-    summary: "Ongoing updates and care to keep your website accurate, current and functional.",
-    covers: ["Content and layout updates", "Dependency and library updates", "Performance checks", "Minor feature additions"],
-    benefits: ["A site that stays current", "Fewer unexpected issues", "A dependable point of contact"],
-    cta: "Ask about maintenance",
-  },
-  {
-    slug: "business-web-applications",
-    title: "Business Web Applications",
-    icon: LayoutDashboard,
-    summary: "Browser-based applications such as portals, dashboards and internal tools.",
-    covers: ["Customer and staff portals", "Dashboards and reporting views", "Role-based access", "Data management interfaces"],
-    benefits: ["Centralized information", "Access from anywhere", "Streamlined day-to-day operations"],
-    cta: "Talk about your web application",
+    slug: "creative-technology",
+    title: "Creative Technology",
+    icon: Sparkles,
+    tagline: "The bit that makes people stop scrolling.",
+    engagement: "Project-based",
+    summary: "Motion, interactive pieces and generative visuals that give a brand something memorable on screen.",
+    covers: ["Motion and animation", "Interactive experiences", "Generative visuals", "Art direction"],
+    benefits: ["Attention where it matters", "A distinctive on-screen presence", "Work that feels current"],
+    cta: "Talk creative tech",
   },
 ];

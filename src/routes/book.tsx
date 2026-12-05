@@ -15,7 +15,7 @@ export const Route = createFileRoute("/book")({
     pageHead({
       path: "/book",
       title: "Book a Consultation — Zaptask LLC",
-      description: "Request a consultation with Zaptask LLC to discuss your website, landing page, frontend or business web application project.",
+      description: "Request a consultation with Zaptask LLC to discuss your brand identity, graphic design, web design or creative technology project.",
     }),
   component: Book,
 });

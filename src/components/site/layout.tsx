@@ -1,6 +1,6 @@
 import { Link } from "@tanstack/react-router";
 import { useState, type ReactNode } from "react";
-import { Menu, X, Mail, ArrowRight } from "lucide-react";
+import { Menu, X, Mail, ArrowRight, Check } from "lucide-react";
 import { buttonVariants } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 import { nav, site } from "@/config/site";
@@ -77,7 +77,7 @@ export function SiteFooter() {
         <div className="md:col-span-4">
           <Logo className="h-7 md:h-8" />
           <p className="mt-4 max-w-xs text-sm text-ink-foreground/65">
-            Website and web application development for small businesses across the {site.markets}.
+            Brand. Print. Web. Motion. Design that gets you seen — an owner-operated creative studio for small businesses in the {site.markets}.
           </p>
           <div className="mt-6 space-y-2">
             <a href={`mailto:${site.email}`} className={cn(a, "flex items-center gap-2")}>
@@ -153,18 +153,24 @@ export function ConsultationCTA() {
       <div className="relative overflow-hidden rounded-3xl bg-ink px-8 py-14 text-ink-foreground md:px-16 md:py-20">
         <div className="pointer-events-none absolute -right-24 -top-24 size-80 rounded-full bg-brand-bright/30 blur-3xl" aria-hidden="true" />
         <div className="relative max-w-2xl">
-          <h2 className="text-3xl font-semibold md:text-4xl">Have a project in mind?</h2>
+          <p className="font-mono text-xs uppercase tracking-wider text-ink-foreground/50">Ready when you are</p>
+          <h2 className="mt-3 text-3xl font-semibold md:text-5xl">Make something worth looking at.</h2>
           <p className="mt-4 text-ink-foreground/70">
-            Share your goals and requirements. We'll review your request and follow up to schedule a conversation.
+            Tell us about your project and we'll send a clear proposal and quote — for a brand, a site, a campaign, or all of it.
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
             <Link to="/book" className={cn(buttonVariants({ size: "lg" }), "h-12")}>
-              Book a Consultation <ArrowRight className="size-4" />
+              Start a project <ArrowRight className="size-4" />
             </Link>
             <Link to="/contact" className="inline-flex h-12 items-center rounded-md border border-ink-foreground/20 px-6 text-sm font-medium transition-colors hover:bg-ink-foreground/10">
               Contact Us
             </Link>
           </div>
+          <ul className="mt-8 flex flex-wrap gap-x-6 gap-y-2 text-sm text-ink-foreground/70">
+            {["Free consultation", "Remote delivery", "Billed in USD"].map((t) => (
+              <li key={t} className="flex items-center gap-1.5"><Check className="size-4 text-brand-bright" />{t}</li>
+            ))}
+          </ul>
         </div>
       </div>
     </section>

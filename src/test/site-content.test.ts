@@ -3,18 +3,26 @@ import { join } from "node:path";
 import { describe, expect, it } from "vitest";
 
 import { site } from "@/config/site";
+import { plans } from "@/data/pricing";
 import { services } from "@/data/services";
 
 // The service list, mailing address and business-focus statements are business
 // rules, not styling: they must stay exactly as confirmed by the owner.
 describe("Site business rules", () => {
-  it("offers only the five confirmed services", () => {
+  it("offers only the four confirmed services", () => {
     expect(services.map((s) => s.title)).toEqual([
-      "Website Development",
-      "Landing Page Development",
-      "Frontend Development",
-      "Website Maintenance & Updates",
-      "Business Web Applications",
+      "Brand Identity",
+      "Graphic Design",
+      "Web Design",
+      "Creative Technology",
+    ]);
+  });
+
+  it("lists the three confirmed monthly plans in USD", () => {
+    expect(plans.map((p) => [p.name, p.price])).toEqual([
+      ["Starter", 199],
+      ["Pro", 599],
+      ["Enterprise", 1199],
     ]);
   });
 
